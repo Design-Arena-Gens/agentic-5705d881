@@ -1,0 +1,124 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: radial-gradient(circle at top, #f9fbff, #edf1ff 35%, #dbe4ff);
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: transparent;
+  color: #1d2433;
+}
+
+.layout {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.hero {
+  text-align: center;
+}
+
+.hero h1 {
+  margin-bottom: 0.75rem;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #1b3a83;
+}
+
+.hero p {
+  margin: 0 auto;
+  max-width: 640px;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.prompt-card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 20px;
+  box-shadow: 0 24px 48px rgba(28, 52, 87, 0.15);
+  backdrop-filter: blur(8px);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.prompt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.prompt-header h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #122859;
+}
+
+button {
+  border: none;
+  padding: 0.65rem 1.2rem;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4361ee, #4895ef);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(67, 97, 238, 0.25);
+}
+
+button:disabled {
+  cursor: not-allowed;
+  box-shadow: none;
+  opacity: 0.75;
+}
+
+button.copied {
+  background: linear-gradient(135deg, #2d6a4f, #43aa8b);
+}
+
+textarea {
+  width: 100%;
+  min-height: 420px;
+  padding: 1.25rem;
+  border-radius: 16px;
+  border: 1px solid rgba(67, 97, 238, 0.25);
+  background: #f7f9ff;
+  resize: vertical;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #14213d;
+}
+
+textarea:focus {
+  outline: 2px solid #4361ee;
+  outline-offset: 3px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 0.9rem;
+  color: rgba(17, 32, 64, 0.7);
+}
+
+@media (max-width: 720px) {
+  .prompt-card {
+    padding: 1.6rem;
+  }
+
+  textarea {
+    min-height: 360px;
+  }
+}
